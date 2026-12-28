@@ -1,1 +1,278 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Story | WorldView Media</title><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/favicon.svg"></head><body><header class="header"><div class="wrap headrow"><a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>WORLDVIEW <b>MEDIA</b><small>NEWS BEYOND BORDERS</small></span></a><div class="actions"><a class="pill" href="index.html">← Home</a><button id="theme" class="iconbtn">◐</button></div></div></header><main class="wrap articlepage"><a class="back" href="index.html">← Back to WorldView</a><span class="kicker" id="cat">WORLDVIEW / EXPLAINER</span><h1 id="headline">A changing world: why context matters more than ever</h1><div class="byline">WORLDVIEW EDITORIAL DESK · SAMPLE ARTICLE</div><img class="articlehero" src="assets/story-world.svg" alt="Editorial illustration"><div class="articlebody"><p class="standfirst">This demonstration article shows the publication layout. Replace sample copy with original, verified reporting before publishing.</p><h2>Look beyond the headline</h2><p>Good journalism gives readers the facts, explains what is known and makes clear what remains uncertain. WorldView Media aims to provide useful context without exaggeration.</p><h2>What readers should know</h2><p>Every published report should identify its sources, distinguish confirmed information from analysis, and be corrected transparently when new evidence emerges.</p><blockquote>Clarity begins with evidence, context and accountability.</blockquote><p><strong>Editorial note:</strong> This is sample website content, not a report of a current event.</p></div></main><footer><div class="wrap foot"><p>© <span id="year"></span> WorldView Media · <a href="about.html">About</a></p></div></footer><script src="script.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Artificial intelligence is changing how people work, learn and create. Explore its opportunities, risks and future in this WorldView Media feature.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tariqkhan-crypto.github.io/worldview-media/article.html">
+<meta property="og:title" content="Artificial Intelligence: Reshaping Our Future | WorldView Media">
+<meta property="og:description" content="A deep look at AI, its opportunities, challenges and responsible future.">
+<meta property="og:type" content="article">
+<title>Artificial Intelligence: Reshaping Our Future | WorldView Media</title>
+<style>
+:root{
+--bg:#08111f;--panel:#101e30;--gold:#e9bd70;
+--white:#f5f3ee;--muted:#aab6c5;--line:#29394c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);
+font-family:Georgia,'Times New Roman',serif;line-height:1.8}
+a{color:inherit;text-decoration:none}
+.progress{height:3px;background:var(--gold);width:0;position:fixed;top:0;left:0;z-index:99}
+.wrap{width:min(1120px,90%);margin:auto}
+.top{border-bottom:1px solid var(--line);font:11px Arial;
+letter-spacing:2px;color:var(--gold);padding:12px 0}
+.top .wrap{display:flex;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line);background:#0b1726}
+.nav{min-height:85px;display:flex;align-items:center;
+justify-content:space-between;gap:20px}
+.logo{font: bold 24px Arial;letter-spacing:1px}
+.logo span{color:var(--gold)}
+.logo small{display:block;font:9px Arial;letter-spacing:4px;color:var(--muted)}
+.links{display:flex;gap:23px;font:13px Arial;color:#d4dce5}
+.links a:hover{color:var(--gold)}
+.hero{padding:78px 0 48px}
+.label{font:11px Arial;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.08;
+letter-spacing:-2px;max-width:950px;margin:22px 0}
+.intro{font-size:21px;color:#bdc8d5;max-width:760px}
+.byline{display:flex;align-items:center;gap:13px;margin:30px 0;
+font:13px Arial;color:var(--muted)}
+.avatar{width:43px;height:43px;border-radius:50%;background:var(--gold);
+color:#101827;display:grid;place-items:center;font-weight:bold}
+.heroart{height:390px;border:1px solid #33465d;border-radius:16px;
+overflow:hidden;position:relative;display:flex;align-items:center;
+justify-content:center;background:
+radial-gradient(circle at 50% 45%,#365b80 0,#162d49 32%,#091423 73%)}
+.heroart:before{content:"";position:absolute;width:290px;height:290px;
+border:1px solid #e9bd7066;border-radius:50%;box-shadow:
+0 0 0 35px #e9bd7010,0 0 0 75px #e9bd7008}
+.globe{font-size:130px;filter:drop-shadow(0 10px 25px #0008)}
+.artcaption{position:absolute;bottom:20px;left:24px;
+font:10px Arial;letter-spacing:2px;color:#d8c49f}
+.articlegrid{display:grid;grid-template-columns:minmax(0,720px) 260px;
+gap:65px;padding:65px 0}
+.content{font-size:18px;color:#d8e0e9}
+.content h2{font-size:32px;line-height:1.25;color:var(--white);
+margin:55px 0 16px}
+.content h3{font-size:23px;color:var(--gold);margin-top:32px}
+.content p{margin:0 0 23px}
+.content strong{color:#fff}
+.content blockquote{border-left:3px solid var(--gold);margin:35px 0;
+padding:15px 24px;background:var(--panel);font-size:21px;
+color:#f2d7a6}
+.toc{position:sticky;top:25px;align-self:start;
+background:var(--panel);padding:25px;border:1px solid var(--line);
+border-radius:12px;font:13px Arial}
+.toc h3{color:var(--gold);font-size:12px;letter-spacing:2px}
+.toc a{display:block;padding:10px 0;border-bottom:1px solid var(--line);
+color:#c3cfdb}
+.toc a:hover{color:var(--gold)}
+.note{background:#14243a;border:1px solid #344a65;padding:22px;
+border-radius:10px;margin:30px 0;font:14px Arial;color:#cbd6e2}
+.note b{color:var(--gold)}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin:35px 0}
+.tags span{border:1px solid var(--line);border-radius:30px;
+padding:7px 13px;font:11px Arial;color:var(--gold)}
+.author{background:var(--panel);border:1px solid var(--line);
+border-radius:13px;padding:25px;display:flex;gap:18px;margin:50px 0}
+.author .avatar{flex-shrink:0}
+.author p{font:13px Arial;color:var(--muted);margin:5px 0}
+.sources{font:13px Arial;color:var(--muted);border-top:1px solid var(--line);
+padding-top:25px}
+.sources a{color:var(--gold);text-decoration:underline}
+footer{border-top:1px solid var(--line);padding:35px 0;
+font:12px Arial;color:var(--muted)}
+.footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.back{display:inline-block;border:1px solid var(--gold);padding:11px 18px;
+border-radius:5px;color:var(--gold);font:12px Arial;margin-top:20px}
+.back:hover{background:var(--gold);color:#08111f}
+@media(max-width:800px){
+.links{display:none}
+.articlegrid{grid-template-columns:1fr;gap:15px;padding-top:35px}
+.toc{position:static;order:-1}
+.hero{padding-top:45px}
+.heroart{height:250px}
+.globe{font-size:95px}
+.intro{font-size:18px}
+.content{font-size:17px}
+.content h2{font-size:27px}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<div class="top">
+<div class="wrap">
+<span>WORLDVIEW MEDIA / SPECIAL REPORT</span>
+<span>INDEPENDENT • INFORMED • INTERNATIONAL</span>
+</div>
+</div>
+
+<header>
+<div class="wrap nav">
+<a class="logo" href="index.html">WORLDVIEW <span>MEDIA</span>
+<small>NEWS BEYOND BORDERS</small></a>
+<nav class="links">
+<a href="index.html">Home</a>
+<a href="index.html#world">World</a>
+<a href="index.html#business">Business</a>
+<a href="index.html#technology">Technology</a>
+<a href="index.html#pakistan">Pakistan</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="wrap hero">
+<div class="label">Technology • Special Feature • 8 min read</div>
+<h1>Artificial Intelligence: The Technology Reshaping Our Future</h1>
+<p class="intro">From classrooms and hospitals to offices and creative studios, artificial intelligence is changing how people solve problems. But its greatest potential depends on the choices humanity makes today.</p>
+<div class="byline">
+<div class="avatar">W</div>
+<div><strong>WorldView Editorial Desk</strong><br>
+29 December 2026 · Educational Feature</div>
+</div>
+
+<div class="heroart">
+<div class="globe">🌐</div>
+<div class="artcaption">THE HUMAN FUTURE IN AN INTELLIGENT AGE</div>
+</div>
+</section>
+
+<section class="wrap articlegrid">
+<article class="content">
+
+<p>Artificial intelligence has moved from the pages of science fiction into everyday life. People now encounter AI when they search the internet, translate a sentence, receive recommendations, analyse information or use digital assistants.</p>
+
+<p>This transformation is not simply about faster computers. It is about a new relationship between people and technology — one that creates opportunities while raising important questions about responsibility, fairness and trust.</p>
+
+<h2 id="meaning">1. What Is Artificial Intelligence?</h2>
+
+<p>Artificial intelligence, commonly called AI, refers to computer systems designed to perform tasks that normally require aspects of human intelligence. These tasks can include recognising patterns, processing language, making predictions and helping solve complex problems.</p>
+
+<p>Modern AI systems can learn patterns from large collections of data. Some can generate text, images, audio or computer code in response to instructions. However, producing a convincing answer does not mean a system understands the world in the same way a human does.</p>
+
+<blockquote>Technology becomes truly valuable when it helps people make better decisions — not when people stop questioning it.</blockquote>
+
+<h2 id="opportunity">2. Opportunities Across Industries</h2>
+
+<h3>Education and learning</h3>
+<p>AI-powered learning tools can explain difficult concepts, provide practice questions and help learners explore subjects at their own pace. Teachers may also use digital tools to organise learning materials and support classroom preparation.</p>
+
+<p>Yet technology cannot replace the encouragement, judgement and personal understanding that good educators bring to students.</p>
+
+<h3>Healthcare and research</h3>
+<p>Researchers are exploring AI tools to help examine medical images, organise scientific information and identify patterns in complex datasets. These systems may support professionals, but medical decisions require qualified human oversight, reliable evidence and careful evaluation.</p>
+
+<h3>Business and productivity</h3>
+<p>Businesses can use AI to summarise documents, assist customer support, analyse information and automate repetitive tasks. Smaller organisations may gain access to tools that once required significant technical resources.</p>
+
+<h3>Science and the environment</h3>
+<p>AI can assist researchers studying weather patterns, energy systems, agriculture and environmental data. Its usefulness depends on accurate information, suitable methods and responsible implementation.</p>
+
+<h2 id="challenges">3. The Challenges We Must Address</h2>
+
+<p>Every powerful technology introduces risks. AI is no exception. Its benefits should not distract from the challenges that governments, businesses and communities need to understand.</p>
+
+<h3>Privacy and personal information</h3>
+<p>AI systems may process sensitive information. Organisations must handle personal data carefully, explain how information is used and apply appropriate security protections.</p>
+
+<h3>Bias and fairness</h3>
+<p>When training data contains historical inequalities or incomplete representation, an AI system may reproduce unfair patterns. Testing across different groups and reviewing outcomes are important safeguards.</p>
+
+<h3>False or misleading information</h3>
+<p>Generative systems can produce statements that sound confident but are inaccurate. Readers should verify important claims using credible sources rather than treating every generated answer as fact.</p>
+
+<h3>Employment and changing skills</h3>
+<p>Automation may change the tasks performed in many professions. Some roles may shrink, others may evolve and new opportunities may emerge. Education, practical training and adaptability will matter as workplaces change.</p>
+
+<div class="note">
+<b>EDITORIAL NOTE</b><br>
+AI is a tool, not an independent authority. Important decisions involving health, law, finance or public safety should not rely on unverified automated output.
+</div>
+
+<h2 id="responsibility">4. Why Responsible AI Matters</h2>
+
+<p>Responsible AI requires more than technical performance. Systems should be evaluated for safety, reliability, transparency, privacy and potential harm.</p>
+
+<p>Organisations should understand where their systems are used, who may be affected and what happens when something goes wrong. Human review, clear accountability and ongoing testing are essential parts of responsible deployment.</p>
+
+<p>International organisations and standards bodies have developed guidance to help governments and businesses think through these challenges. Such frameworks provide useful starting points, although implementation must reflect local laws and circumstances.</p>
+
+<h2 id="future">5. What Does the Future Hold?</h2>
+
+<p>The future of AI will not be determined by technology alone. It will also depend on education, public policy, scientific research, business decisions and the expectations of ordinary people.</p>
+
+<p>For students, learning how to ask good questions and evaluate information will become increasingly valuable. For professionals, combining subject knowledge with digital skills may open new possibilities. For organisations, trust and accountability will be as important as efficiency.</p>
+
+<p>The most useful approach is neither blind excitement nor automatic fear. It is informed curiosity: understanding what AI can do, recognising what it cannot reliably do and deciding where human judgement must remain central.</p>
+
+<h2 id="conclusion">The Bigger Picture</h2>
+
+<p>Artificial intelligence is one of the important technological developments of our time. It offers ways to support research, improve productivity and expand access to information. It also creates difficult questions about privacy, fairness, employment and trust.</p>
+
+<p>The real measure of progress will not be how advanced machines become. It will be whether people use these tools to build a safer, fairer and more informed world.</p>
+
+<div class="tags">
+<span>ARTIFICIAL INTELLIGENCE</span>
+<span>TECHNOLOGY</span>
+<span>INNOVATION</span>
+<span>FUTURE</span>
+</div>
+
+<div class="sources">
+<strong>Further reading and references</strong>
+<p>For readers who want to explore responsible AI further:</p>
+<ul>
+<li><a href="https://www.oecd.org/en/topics/ai-principles.html" target="_blank" rel="noopener">OECD AI Principles</a></li>
+<li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST AI Risk Management Framework</a></li>
+</ul>
+<p><strong>Editorial transparency:</strong> This is an original educational explainer prepared for WorldView Media. It is not breaking news or financial, legal or medical advice. The references above provide further reading, not verification of every statement in this article.</p>
+</div>
+
+<div class="author">
+<div class="avatar">W</div>
+<div>
+<strong>WorldView Editorial Desk</strong>
+<p>Independent explanatory journalism exploring world affairs, technology, business and ideas shaping our future.</p>
+<a href="about.html" style="color:#e9bd70;font:12px Arial">About our publication →</a>
+</div>
+</div>
+
+<a class="back" href="index.html">← Back to WorldView Media</a>
+</article>
+
+<aside class="toc">
+<h3>IN THIS ARTICLE</h3>
+<a href="#meaning">01 — Understanding AI</a>
+<a href="#opportunity">02 — Opportunities</a>
+<a href="#challenges">03 — Challenges</a>
+<a href="#responsibility">04 — Responsible AI</a>
+<a href="#future">05 — The Future</a>
+<a href="#conclusion">06 — Conclusion</a>
+</aside>
+</section>
+</main>
+
+<footer>
+<div class="wrap footrow">
+<div><strong>WORLDVIEW MEDIA</strong><br>News Beyond Borders</div>
+<div>Independent • Informed • International</div>
+<div>© 2026 WorldView Media</div>
+</div>
+</footer>
+
+<script>
+window.addEventListener("scroll",function(){
+const total=document.documentElement.scrollHeight-window.innerHeight;
+const progress=total>0?(window.scrollY/total)*100:0;
+document.getElementById("progress").style.width=progress+"%";
+});
+</script>
+</body>
+</html>
