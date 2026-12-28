@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tariqkhan-crypto.github.io/worldview-media/sitemap.xml
